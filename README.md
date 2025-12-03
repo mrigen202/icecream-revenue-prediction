@@ -67,5 +67,4 @@ streamlit run app.py
 ## 🚀 Live Demo
 
 👉 Click here to see the app:  
-https://icecream-revenue-prediction.streamlit.app
-
+https://icecream-revenue-prediction-020.streamlit.app/
